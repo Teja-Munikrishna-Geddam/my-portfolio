@@ -5,6 +5,8 @@ import ems from "../img/ems.png";
 import cwm from "../img/creative-web-mall.png";
 import pac from "../img/pac.png";
 import ChatApp from "../img/ChattingApp2.png";
+import whatsappClone from "../img/WhatsappClone.png";
+import travelAgency from "../img/travelagency.png";
 
 
 function Projects() {
@@ -50,17 +52,17 @@ function Projects() {
         </div>
 
         <div className='Project-Card'>
-          <img className='Project-Img' src={pac} alt=''></img>
+          <img className='Project-Img' src={whatsappClone} alt='Whatsapp Clone'></img>
           <h1 className='Project-Title'>Whatsapp Clone Webapp</h1>
           <p className='Project-Description'>We used PERN stack to build this app. </p>
-          <a href='https://teja-munikrishna-geddam.github.io/apps-store-clone/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
+          <a href='https://whatsapp-clone-frontend-dt6j.onrender.com/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
         </div>
 
         <div className='Project-Card'>
-          <img className='Project-Img' src={pac} alt=''></img>
+          <img className='Project-Img' src={travelAgency} alt='Travel Agency '></img>
           <h1 className='Project-Title'>Travel Agency </h1>
           <p className='Project-Description'>We used HTML and CSS to build this app. </p>
-          <a href='https://teja-munikrishna-geddam.github.io/apps-store-clone/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
+          <a href='https://teja-munikrishna-geddam.github.io/travel-agency/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
         </div>
         
       </section>
