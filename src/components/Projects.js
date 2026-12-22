@@ -48,6 +48,21 @@ function Projects() {
           <p className='Project-Description'>We used React Js to build this app. </p>
           <a href='https://teja-munikrishna-geddam.github.io/apps-store-clone/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
         </div>
+
+        <div className='Project-Card'>
+          <img className='Project-Img' src={pac} alt=''></img>
+          <h1 className='Project-Title'>Whatsapp Clone Webapp</h1>
+          <p className='Project-Description'>We used PERN stack to build this app. </p>
+          <a href='https://teja-munikrishna-geddam.github.io/apps-store-clone/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
+        </div>
+
+        <div className='Project-Card'>
+          <img className='Project-Img' src={pac} alt=''></img>
+          <h1 className='Project-Title'>Travel Agency </h1>
+          <p className='Project-Description'>We used HTML and CSS to build this app. </p>
+          <a href='https://teja-munikrishna-geddam.github.io/apps-store-clone/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
+        </div>
+        
       </section>
     </div>
   )
