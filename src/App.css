@@ -162,8 +162,8 @@ section,
 
 /* Responsive hero profile image with smooth hover transition */
 .hero-container img {
-  width: clamp(240px, 28vw, 340px);
-  height: clamp(280px, 28vw, 340px);
+  width: clamp(200px, 28vw, 340px);
+  height: clamp(200px, 30vw, 450px);
   object-fit: cover; /* Prevents stretching/distortion */
   border-radius: 2rem 5rem;
   border: 4px solid rgba(0, 245, 212, 0.6);

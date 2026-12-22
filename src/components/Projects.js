@@ -7,6 +7,8 @@ import pac from "../img/pac.png";
 import ChatApp from "../img/ChattingApp2.png";
 import whatsappClone from "../img/WhatsappClone.png";
 import travelAgency from "../img/travelagency.png";
+import snjProject from "../img/snjproject.png";
+import dealerWebsite from "../img/eshwarimotors.png";
 
 
 function Projects() {
@@ -16,7 +18,7 @@ function Projects() {
         
         <div className='Project-Card'>
           <img className='Project-Img' src={ChatApp} alt=''></img>
-          <h1 className='Project-Title'>Chatting Webapp</h1>
+          <h1 className='Project-Title'>Group Chatting Webapp</h1>
           <p className='Project-Description'>We used ExpressJs,NodeJS,JavaScript to build this app. </p>
           <a href='https://my-chat-app-avvf.onrender.com/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
         </div>
@@ -35,7 +37,7 @@ function Projects() {
         <div className='Project-Card'>
           <img className='Project-Img' src={ems} alt=''></img>
           <h1 className='Project-Title'>Employee Management System App</h1>
-          <p className='Project-Description'>We used React Js to build this app. </p>
+          <p className='Project-Description'>We used Spring Boot to build this app. </p>
           <a href='https://teja-munikrishna-geddam.github.io/employee-management-system/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
         </div>
         <div className='Project-Card'>
@@ -63,6 +65,20 @@ function Projects() {
           <h1 className='Project-Title'>Travel Agency </h1>
           <p className='Project-Description'>We used HTML and CSS to build this app. </p>
           <a href='https://teja-munikrishna-geddam.github.io/travel-agency/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
+        </div>
+
+        <div className='Project-Card'>
+          <img className='Project-Img' src={snjProject} alt='SNJ Solutions Vashi '></img>
+          <h1 className='Project-Title'>Billing App</h1>
+          <p className='Project-Description'>We used HTML and CSS to build this app. </p>
+          <a href='https://bill-generator-app-a9vx.onrender.com/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
+        </div>
+
+        <div className='Project-Card'>
+          <img className='Project-Img' src={dealerWebsite} alt='Eshwari Motors Cars website '></img>
+          <h1 className='Project-Title'>Eshwari Motors Cars website </h1>
+          <p className='Project-Description'>We used MERN stack to build this app. </p>
+          <a href='https://www.eshwarimotors.com/' className="project-link" target='_Blank' rel="noopener noreferrer" >Open Project</a>
         </div>
         
       </section>
